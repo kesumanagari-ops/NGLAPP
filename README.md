@@ -57,7 +57,7 @@ Berikut adalah dokumentasi tampilan aplikasi:
 ## 🚀 Cara Menjalankan Aplikasi
 1.  **Clone** repository ini ke laptop Anda:
     ```bash
-    git clone [LINK_GITHUB_REPO_TEMANMU_DISINI]
+    git clone https://github.com/kesumanagari-ops/NGLAPP.git
     ```
 2.  Buka project di **Android Studio**.
 3.  Pastikan file `google-services.json` (Firebase) sudah terhubung.
