@@ -64,4 +64,4 @@ Berikut adalah dokumentasi tampilan aplikasi:
 4.  **Sync Gradle** dan jalankan (**Run**) pada Emulator atau HP Fisik.
 
 ---
-**Copyright © 2026 [Kesuma Nagari Pia Wangsa Paliwan] | [MIT]. All Rights Reserved.**
+**Copyright © 2026 [Kesuma Nagari Pia Wangsa Paliwan]. All Rights Reserved.**
