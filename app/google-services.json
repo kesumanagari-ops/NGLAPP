@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "117902203662",
+    "firebase_url": "https://nglliteapp-default-rtdb.firebaseio.com",
+    "project_id": "nglliteapp",
+    "storage_bucket": "nglliteapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117902203662:android:4d4773dc0ff440f814955f",
+        "android_client_info": {
+          "package_name": "com.example.nglapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "117902203662-28jsh7l22289ir8vpmpr9i94035huph6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nglapp",
+            "certificate_hash": "a5f2fb2c862bd9c982215c00aaaa5ec2fd9ddeee"
+          }
+        },
+        {
+          "client_id": "117902203662-tlbmu1ka89ornbrfedpbetld7kdtl8bc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_M0uJDQwG3E6rNmgPnviFj-3FGNnB-rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "117902203662-tlbmu1ka89ornbrfedpbetld7kdtl8bc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
