@@ -11,6 +11,8 @@ Proyek ini dikembangkan untuk memenuhi Tugas Besar / Ujian Akhir Semester (UAS) 
 * **Prodi:** Informatika - Universitas Cokroaminoto Palopo
 
 ## 📱 Deskripsi Aplikasi
+* **Nama Aplikasi:** NGL Lite
+* **Aplikasi Rujukan:** NGL (q&a anonim) - [Link Play Store](https://play.google.com/store/apps/details?id=com.nglreactnative)
 **NGL Lite** adalah aplikasi pengirim pesan rahasia (anonymous). Pengguna dapat menerima pesan dari orang tak dikenal, membacanya dalam tampilan inbox yang interaktif, serta memiliki kontrol penuh untuk mengelola pesan tersebut (termasuk mengedit typo atau menghapus pesan spam).
 
 ## 🛠️ Teknologi & Tools
